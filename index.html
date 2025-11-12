@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Clipboard Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+      body {
+        font-family: "Bai Jamjuree", sans-serif;
+      }
+    </style>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="text-gray-600 bg-gray-50">
+    <!-- HERO -->
+    <section
+      class="flex flex-col items-center text-center px-6 py-20 bg-no-repeat bg-top bg-contain md:bg-[url('./images/bg-header-desktop.png')] bg-[url('./images/bg-header-mobile.png')]"
+    >
+      <img src="./images/logo.svg" alt="Clipboard Logo" class="mb-10" />
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+        A history of everything you copy
+      </h1>
+      <p class="max-w-xl mb-10 text-gray-400">
+        Clipboard allows you to track and organize everything you copy.
+        Instantly access your clipboard on all your devices.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <button
+          class="bg-[hsl(171,66%,44%)] hover:bg-[hsl(171,66%,39%)] text-white font-semibold py-3 px-8 rounded-full shadow-md"
+        >
+          Download for iOS
+        </button>
+        <button
+          class="bg-[hsl(233,100%,69%)] hover:bg-[hsl(233,100%,64%)] text-white font-semibold py-3 px-8 rounded-full shadow-md"
+        >
+          Download for Mac
+        </button>
+      </div>
+    </section>
+
+    <!-- SNIPPETS -->
+    <section class="text-center px-6 py-20">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+        Keep track of your snippets
+      </h2>
+      <p class="max-w-xl mx-auto mb-12 text-gray-400">
+        Clipboard instantly stores any item you copy in the cloud, meaning you
+        can access your snippets immediately on all your devices. Our Mac and
+        iOS apps will help you organize everything.
+      </p>
+
+      <div class="flex flex-col md:flex-row items-center gap-12 md:gap-20">
+        <img
+          src="./images/image-computer.png"
+          alt="Computer"
+          class="w-full md:w-1/2"
+        />
+        <div class="text-left max-w-sm space-y-8">
+          <div>
+            <h3 class="font-bold text-gray-800 mb-2">Quick Search</h3>
+            <p class="text-gray-400">Easily search your snippets by content, category, or app.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-gray-800 mb-2">iCloud Sync</h3>
+            <p class="text-gray-400">Instantly saves and syncs snippets across all your devices.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-gray-800 mb-2">Complete History</h3>
+            <p class="text-gray-400">
+              Retrieve any snippet from the first moment you started using the
+              app.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCESS ANYWHERE -->
+    <section class="text-center px-6 py-20 bg-white">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+        Access Clipboard anywhere
+      </h2>
+      <p class="max-w-xl mx-auto mb-12 text-gray-400 ">
+        Whether you’re on the go, or at your computer, you can access all your
+        Clipboard snippets in a few simple clicks.
+      </p>
+      <img
+        src="./images/image-devices.png"
+        alt="Devices"
+        class="max-w-3xl mx-auto"
+      />
+    </section>
+
+    <!-- COMPANY LOGOS -->
+    
+
+    <!-- SUPERCHARGE -->
+    <section class="text-center px-6 py-20">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+        Supercharge your workflow
+      </h2>
+      <p class="max-w-xl mx-auto mb-16">
+        We’ve got the tools to boost your productivity.
+      </p>
+
+      <div
+        class="grid md:grid-cols-3 gap-10 max-w-5xl mx-auto text-center items-start"
+      >
+        <div>
+          <img
+            src="./images/icon-blacklist.svg"
+            alt="Blacklist"
+            class="mx-auto mb-6"
+          />
+          <h3 class="font-bold text-gray-800 mb-2">Create blacklists</h3>
+          <p>
+            Ensure sensitive information never makes its way to your clipboard.
+          </p>
+        </div>
+
+        <div>
+          <img src="./images/icon-text.svg" alt="Text" class="mx-auto mb-6" />
+          <h3 class="font-bold text-gray-800 mb-2">Plain text snippets</h3>
+          <p>
+            Remove unwanted formatting from copied text for a consistent look.
+          </p>
+        </div>
+
+        <div>
+          <img
+            src="./images/icon-preview.svg"
+            alt="Preview"
+            class="mx-auto mb-6"
+          />
+          <h3 class="font-bold text-gray-800 mb-2">Sneak preview</h3>
+          <p>Quick preview of all snippets for easy access.</p>
+        </div>
+      </div>
+    </section>
+      <section
+      class="flex flex-col md:flex-row justify-center items-center gap-16 py-20 px-6 bg-gray-50"
+    >
+      <img src="./images/logo-google.png" alt="Google" class="w-32" />
+      <img src="./images/logo-ibm.png" alt="IBM" class="w-28" />
+      <img src="./images/logo-microsoft.png" alt="Microsoft" class="w-32" />
+      <img src="./images/logo-hp.png" alt="HP" class="w-20" />
+      <img
+        src="./images/logo-vector-graphics.png"
+        alt="Vector Graphics"
+        class="w-28"
+      />
+    </section>
+
+    <!-- DOWNLOAD SECTION -->
+    <section class="text-center px-6 py-20 bg-white">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+        Clipboard for iOS and Mac OS
+      </h2>
+      <p class="max-w-xl mx-auto mb-10 text-gray-400">
+        Available for free on the App Store. Download for Mac or iOS, sync with
+        iCloud and you’re ready to start adding to your clipboard.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button
+          class="bg-[hsl(171,66%,44%)] hover:bg-[hsl(171,66%,39%)] text-white font-semibold py-3 px-8 rounded-full shadow-md"
+        >
+          Download for iOS
+        </button>
+        <button
+          class="bg-[hsl(233,100%,69%)] hover:bg-[hsl(233,100%,64%)] text-white font-semibold py-3 px-8 rounded-full shadow-md"
+        >
+          Download for Mac
+        </button>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-100 py-12">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left px-6 gap-6"
+      >
+        <img src="./images/logo.svg" alt="Logo" class="w-16 mb-4 md:mb-0" />
+
+        <div class="flex flex-col md:flex-row gap-8 text-sm">
+          <div class="space-y-2">
+            <p>FAQs</p>
+            <p>Contact Us</p>
+          </div>
+          <div class="space-y-2">
+            <p>Privacy Policy</p>
+            <p>Press Kit</p>
+          </div>
+          <div class="space-y-2">
+            <p>Install Guide</p>
+          </div>
+        </div>
+
+        <div class="flex gap-6 mt-4 md:mt-0">
+          <img src="./images/icon-facebook.svg" alt="Facebook" />
+          <img src="./images/icon-twitter.svg" alt="Twitter" />
+          <img src="./images/icon-instagram.svg" alt="Instagram" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
